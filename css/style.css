@@ -1,0 +1,275 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 50%, #6dd5ed 100%);
+  background-repeat: no-repeat;
+  margin: 0;
+  font-family: "Inter", sans-serif;
+}
+
+ 
+#calculadora {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ 
+  width: 340px;
+  height: 570px;
+ 
+ 
+  background-color: #10202d;
+  border-radius: 25px;
+}
+ 
+#telas {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+}
+ 
+#calculo {
+  font-size: larger;
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  text-align: right;
+ 
+  margin-top: 80px;
+ 
+  width: 290px;
+  height: 35px;
+ 
+  padding: 5px 10px;
+  border-radius: 8px;
+ 
+  overflow: auto;
+}
+ 
+#calculo::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+ 
+#calculo::-webkit-scrollbar-track {
+  background-color: #10202d;
+}
+ 
+#calculo::-webkit-scrollbar-thumb{
+  background-color: #005db2;
+  border-radius: 10px;
+}
+ 
+#calculo span.numero {
+  color: #808080;
+}
+ 
+#calculo span.operador {
+  color: #109dff;
+}
+ 
+#tela {
+  font-size: x-large;
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  text-align: right;
+  color: white;
+ 
+ 
+  margin-top: 30px;
+ 
+  width: 290px;
+  height: 35px;
+ 
+  padding: 5px 10px;
+ 
+  border-radius: 8px;
+ 
+  overflow: auto;
+}
+ 
+#tela::-webkit-scrollbar {
+  height: 5px;
+  width: 5px;
+}
+ 
+#tela::-webkit-scrollbar-track {
+  background-color: #10202d;
+}
+ 
+#tela::-webkit-scrollbar-thumb{
+  background-color: #005db2;
+  border-radius: 10px;
+}
+ 
+#telas input {
+  width: 320px;
+}
+ 
+.botoes {
+  display: flex;
+  flex-direction: column;
+  margin-top: 40px;
+}
+ 
+.costumizacao-master0 {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+ 
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+ 
+.costumizacao-master1 {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+ 
+ 
+  margin-top: 7px;
+  margin-bottom: 10px;
+}
+ 
+.costumizacao-master2 {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+ 
+ 
+  margin-top: 7px;
+  margin-bottom: 10px;
+}
+ 
+.costumizacao-master3 {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+ 
+ 
+  margin-top: 7px;
+  margin-bottom: 10px;
+}
+ 
+.costumizacao-master4 {
+  display: grid;
+  grid-template-columns: repeat(3, 80px);
+ 
+ 
+  margin-top: 20px;
+}
+ 
+.costumizacao-nums {
+  background-color: #26313c;
+  border: none;
+  border-radius: 15px;
+ 
+  font-family: "Inter", sans-serif;
+  font-weight: bolder;
+  font-size: larger;
+  color: #28a5fa;
+ 
+  height: 50px;
+ 
+ 
+}
+ 
+.costumizacao-apagar {
+  background-color: #4b565e;
+  color: #a0a1a2;
+ 
+  font-weight: bolder;
+  font-family: "Inter", sans-serif;
+  font-size: larger;
+ 
+  border: none;
+  border-radius: 15px;
+ 
+  height: 45px;
+}
+ 
+.costumizacao-divisao {
+  background-color: #005db2;
+  color: #339dff;
+ 
+  font-weight: bolder;
+  font-family: "Inter", sans-serif;
+  font-size: larger;
+ 
+  border: none;
+  border-radius: 15px;
+}
+ 
+.costumizacao-operacoes {
+  background-color: #005db2;
+  color: #339dff;
+ 
+  font-weight: bolder;
+  font-family: "Inter", sans-serif;
+  font-size: larger;
+ 
+  border: none;
+  border-radius: 15px;
+ 
+  height: 45px;
+  width: 50px;
+}
+ 
+.costumizacao-soma {
+  background-color: #005db2;
+  color: #339dff;
+ 
+  font-weight: bolder;
+  font-family: "Inter", sans-serif;
+  font-size: x-large;
+ 
+  border: none;
+  border-radius: 15px;
+  height: 80px;
+}
+ 
+.costumizacao-igual {
+  background-color: #1991ff;
+  color: #b2daff;
+ 
+  font-weight: bolder;
+  font-family: "Inter", sans-serif;
+  font-size: larger;
+ 
+  border: none;
+  border-radius: 15px;
+ 
+  height: 86px;
+}
+ 
+.costumizacao-botoes-master {
+  width: 70px;
+  height: 70px;
+  font-size: 1.2rem;
+}
+ 
+.tamanho-botoes {
+  justify-self: center;
+  width: 55px;
+}
+ 
+.wrapper-numeros-operacoes {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+}
+ 
+#botoes-linhamaldita {
+  display: flex;
+  flex-direction: column;
+  margin-left: 10px;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.costumizacao-nums:hover,
+.costumizacao-apagar:hover,
+.costumizacao-divisao:hover,
+.costumizacao-operacoes:hover,
+.costumizacao-soma:hover,
+.costumizacao-igual:hover {
+  transform: scale(1.08);
+  filter: brightness(1.2);
+}
